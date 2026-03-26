@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="./src/assets/scissors.svg" />
+
+    <title>Hair Day</title>
+  <link rel="icon" href="scissors.svg"><script defer src="main.js"></script></head>
+  <body>
+    <div class="container">
+      <img src="./src/assets/logo.svg" alt="Logo" class="logo" />
+
+      <main class="schedule">
+        <header>
+          <div id="schedule">
+            <h1>Sua agenda</h1>
+            <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
+          </div>
+
+          <div class="input input-calendar-schedule">
+            <i><img src="./src/assets/calendar.svg" alt="Calendário" /></i>
+            <input type="date" id="date-schedule" name="date-schedule" required />
+          </div>
+        </header>
+
+        <section class="schedule-period">
+          <header>
+            <img src="./src/assets/morning.svg" alt="Manhã" />
+            <strong>Manhã</strong>
+            <span>09h-12h</span>
+          </header>
+          <ul id="period-morning" class="period">
+            <!-- Exemplo
+            <li>
+              <strong class="horario">11:00</strong>
+              <strong class="pet-name">Thor</strong>
+              <span>Fernanda Costa</span>
+              <p class="description">Vacinação</p>
+              <a class="remove-icon">Remover agendamento</a>
+            </li>
+              -->
+          </ul>
+        </section>
+
+        <section class="schedule-period">
+          <header>
+            <img src="./src/assets/afternoon.svg" alt="Tarde" />
+            <strong>Tarde</strong>
+            <span>13h-18h</span>
+          </header>
+          <ul id="period-afternoon" class="period">
+            <!-- Exemplo 
+            <li>
+              <strong class="horario">11:00</strong>
+              <strong class="pet-name">Thor</strong>
+              <span>Fernanda Costa</span>
+              <p class="description">Vacinação</p>
+              <a class="remove-icon">Remover agendamento</a>
+            </li>
+            <li>
+              <strong class="horario">11:00</strong>
+              <strong class="pet-name">Thor</strong>
+              <span>Fernanda Costa</span>
+              <p class="description">Vacinação</p>
+              <a class="remove-icon">Remover agendamento</a>
+            </li>
+            <li>
+              <strong class="horario">11:00</strong>
+              <strong class="pet-name">Thor</strong>
+              <span>Fernanda Costa</span>
+              <p class="description">Vacinação</p>
+              <a class="remove-icon">Remover agendamento</a>
+            </li>
+            -->
+          </ul>
+        </section>
+
+        <section class="schedule-period">
+          <header>
+            <img src="./src/assets/night.svg" alt="noite" />
+            <strong>noite</strong>
+            <span>19h-21h</span>
+          </header>
+          <ul id="period-night" class="period">
+            <!-- Exemplo 
+            <li>
+              <strong class="horario">11:00</strong>
+              <strong class="pet-name">Thor</strong>
+              <span>Fernanda Costa</span>
+              <p class="description">Vacinação</p>
+              <a class="remove-icon">Remover agendamento</a>
+            </li>
+            -->
+          </ul>
+        </section>
+
+        <button class="new-schedule">Novo Agendamento</button>
+      </main>
+    </div>
+
+    <div class="modal hidden">
+      <div class="modal-overlay"></div>
+
+      <div class="modal-content">
+        <form class="form">
+          <header>
+            <h1>Agende um atendimento</h1>
+            <p>
+              Preencha os dados do cliente para realizar o pagamento.
+            </p>
+          </header>
+
+          <label for="client" class="label">Nome do tutor</label>
+          <div class="input">
+            <i><img src="./src/assets/person.svg" alt="Calendário" /></i>
+            <input
+              type="text"
+              id="client"
+              name="client"
+              placeholder="Helena Souza"
+            />
+          </div>
+
+          <label for="pet" class="label">Nome do pet</label>
+          <div class="input">
+            <i><img src="./src/assets/pet.svg" alt="Calendário" /></i>
+            <input
+              type="text"
+              id="pet"
+              name="pet"
+              placeholder="Cheddar"
+            />
+          </div>
+
+          <label for="phone" class="label">Telefone</label>
+          <div class="input">
+            <i><img src="./src/assets/phone.svg" alt="Calendário" /></i>
+            <input
+              type="number"
+              id="phone"
+              name="phone"
+              placeholder="(00) 0 0000-0000"
+            />
+          </div>
+
+          <label for="description" class="label">Descrição do serviço</label>
+          <div class="input">
+            <input
+              type="text"
+              id="description"
+              name="description"
+              placeholder="Banho e tosa"
+            />
+          </div>
+
+          <label for="date" class="label">Data</label>
+          <div class="input">
+            <i><img src="./src/assets/calendar.svg" alt="Calendário" /></i>
+            <input type="date" id="date" name="date"  />
+          </div>
+
+          <label for="time" class="label">Hora</label>
+          <div class="input">
+            <i><img src="./src/assets/time.svg" alt="Calendário" /></i>
+            <input type="time" id="time" name="time"  />
+          </div>
+
+          <button type="submit" class="button">Agendar</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
